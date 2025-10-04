@@ -1,0 +1,1 @@
+Implement function `two_sum(nums, target)` that returns indices [i, j] (i<j) such that nums[i]+nums[j]=target. If none, return []. Prefer O(n) time, O(n) space. Handle negatives and duplicates.

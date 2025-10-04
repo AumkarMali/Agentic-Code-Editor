@@ -1,0 +1,9 @@
+[project]
+name = "self-correcting-agent"
+version = "0.1.0"
+dependencies = []
+
+
+[tool.pytest.ini_options]
+pythonpath = ["tasks/two_sum/src"]
+addopts = "-q"
